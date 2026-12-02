@@ -155,6 +155,15 @@ footer.site {
 }
 footer.site .wrap { max-width: var(--wide); }
 footer.site a { color: var(--ink-2); }
+
+.pick {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.15rem 1.2rem 1rem;
+  margin: 1.5rem 0;
+}
+.pick h2 { margin-top: 0; }
 @media (max-width: 640px) {
   table { display: block; overflow-x: auto; }
 }
