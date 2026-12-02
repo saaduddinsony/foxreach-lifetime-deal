@@ -135,6 +135,7 @@ th, td {
 }
 th { background: #efe8dc; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.8rem; letter-spacing: 0.02em; }
 tr.hl td { background: #f3e0d4; font-weight: 600; }
+td.not-comparable { color: var(--muted); font-size: 0.88rem; font-weight: 400; }
 .note, .caveat {
   color: var(--ink-2);
   font-size: 0.95rem;

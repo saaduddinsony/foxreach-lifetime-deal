@@ -14,6 +14,6 @@ Affiliate links (never drop `ref=10offlifetime`):
 - Lifetime (solo / smaller buyers): https://www.foxreach.io/lifetime?ref=10offlifetime
 - Subscriptions (Growth / Agency teams): https://www.foxreach.io/?ref=10offlifetime
 
-Last verified: 2 December 2026.
+Prices checked: 2 December 2026.
 
-This repository is a static site (HTML and CSS only). There are no aggregate ratings in the structured data. The `/coupon` path redirects to the review.
+This repository is a static site (HTML, CSS, and a little client-side JavaScript for the calculator). There are no aggregate ratings in the structured data. The `/coupon` path redirects to the review.
