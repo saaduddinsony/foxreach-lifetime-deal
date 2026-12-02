@@ -4,7 +4,7 @@
     <loc>https://foxreach-lifetime-deal.vercel.app/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://foxreach-lifetime-deal.vercel.app/review/</loc>
@@ -22,6 +22,30 @@
     <loc>https://foxreach-lifetime-deal.vercel.app/calculator/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://foxreach-lifetime-deal.vercel.app/guides/five-year-cost-cold-email-stack/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foxreach-lifetime-deal.vercel.app/compare/foxreach-vs-instantly/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foxreach-lifetime-deal.vercel.app/guides/lifetime-vs-monthly-cold-email-tools/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foxreach-lifetime-deal.vercel.app/guides/cold-email-mailbox-warmup-data-costs/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

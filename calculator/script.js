@@ -114,7 +114,7 @@
   var ADDON = { mailbox: 4.5, revealPack: 9.5, verifyThousand: 2.5 };
 
   function money(n) {
-    if (!isFinite(n)) return "—";
+    if (!isFinite(n)) return "n/a";
     return n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 });
   }
 
@@ -141,7 +141,7 @@
   }
 
   function monthsToPayback(price, monthlyBill) {
-    if (!monthlyBill || monthlyBill <= 0) return "—";
+    if (!monthlyBill || monthlyBill <= 0) return "n/a";
     return (price / monthlyBill).toFixed(1) + " months";
   }
 

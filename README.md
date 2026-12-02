@@ -6,6 +6,10 @@ Public, indexable pages: an independent review and buying guide for FoxReach. Th
 - Review: `https://foxreach-lifetime-deal.vercel.app/review/`
 - Comparison: `https://foxreach-lifetime-deal.vercel.app/compare/`
 - Calculator: `https://foxreach-lifetime-deal.vercel.app/calculator/`
+- 5-year cost guide: `https://foxreach-lifetime-deal.vercel.app/guides/five-year-cost-cold-email-stack/`
+- FoxReach vs Instantly: `https://foxreach-lifetime-deal.vercel.app/compare/foxreach-vs-instantly/`
+- Lifetime vs monthly: `https://foxreach-lifetime-deal.vercel.app/guides/lifetime-vs-monthly-cold-email-tools/`
+- Mailbox and data costs: `https://foxreach-lifetime-deal.vercel.app/guides/cold-email-mailbox-warmup-data-costs/`
 
 The lifetime discount code is published only in the review. Referred lifetime purchases get 10% off the one-time price. Referred subscriptions get 10% off the first three months only.
 
