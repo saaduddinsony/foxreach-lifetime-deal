@@ -218,3 +218,9 @@ footer.site a { color: var(--ink-2); }
 .stat .value { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
 .stat .sub { font-size: 0.88rem; color: var(--muted); }
 #results[hidden] { display: none; }
+
+button.cta {
+  border: 0;
+  cursor: pointer;
+  font-size: 1rem;
+}
