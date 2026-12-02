@@ -5,6 +5,7 @@ Public, indexable pages: an independent review and buying guide for FoxReach. Th
 - Guide: `https://foxreach-lifetime-deal.vercel.app/`
 - Review: `https://foxreach-lifetime-deal.vercel.app/review/`
 - Comparison: `https://foxreach-lifetime-deal.vercel.app/compare/`
+- Calculator: `https://foxreach-lifetime-deal.vercel.app/calculator/`
 
 The lifetime discount code is published only in the review. Referred lifetime purchases get 10% off the one-time price. Referred subscriptions get 10% off the first three months only.
 
